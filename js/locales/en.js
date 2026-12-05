@@ -23,6 +23,7 @@ export default {
     "home.deleteFailed": "Couldn't delete the template.",
     "home.orderFailed": "Couldn't save the new order",
     "home.addTemplate": "Add template",
+    "home.howTo": "How to prepare your template",
 
     "form.save": "Save",
     "form.saveDocx": "Save as .docx",

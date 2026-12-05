@@ -23,6 +23,7 @@ export default {
     "home.deleteFailed": "לא ניתן היה למחוק את התבנית.",
     "home.orderFailed": "לא ניתן היה לשמור את הסדר החדש",
     "home.deleteTemplate": "מחיקת תבנית",
+    "home.howTo": "איך להכין את התבנית",
 
     "form.save": "שמירה",
     "form.saveDocx": "שמירה כקובץ Word",
