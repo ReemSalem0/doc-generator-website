@@ -227,3 +227,46 @@ button:disabled {
 /*Drag and Drop END*/
 
 /*template section END*/
+
+/* Tutorial button */
+/* CHANGED: tutorial button beside the Templates heading */
+.templates-section h2[data-i18n="home.title"] {
+    display: inline-block;
+}
+
+#tutorialBtn svg {
+    width: 1.3em;
+    height: 1.3em;
+    fill: currentColor;
+}
+
+#tutorialDialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(90vw, 480px);
+    height: fit-content;
+    max-height: 80vh;
+    overflow: auto;
+    padding: 24px;
+    border: none;
+    border-radius: 12px;
+}
+
+#tutorialDialog .closeTutorialBtn {
+    position: absolute;
+    top: 8px;
+    inset-inline-end: 8px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: inherit;
+}
+
+#tutorialDialog p {
+    white-space: pre-line;
+}
+
+
+/* Tutorial END */

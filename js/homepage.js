@@ -306,8 +306,28 @@ async function showHomepage() {
     }
 }
 
+// Opens the tutorial modal from the question button
+function setupTutorial(){
+    const tutorialBtn = document.getElementById("tutorialBtn");
+    const tutorialDialog = document.getElementById("tutorialDialog");
+    const closeTutorialBtn = tutorialDialog.querySelector(".closeTutorialBtn");
+
+    tutorialBtn.addEventListener("click", () => tutorialDialog.showModal());
+    closeTutorialBtn.addEventListener("click", () => tutorialDialog.close());
+
+    tutorialDialog.addEventListener("click", (event) => {
+        const rect = tutorialDialog.getBoundingClientRect();
+        const clickedOutside =
+            event.clientX < rect.left || event.clientX > rect.right ||
+            event.clientY < rect.top || event.clientY > rect.bottom;
+        if (clickedOutside) tutorialDialog.close();
+    });
+}
+
+
 if (navigator.storage?.persist) {
     navigator.storage.persist();
 }
 
+setupTutorial();
 showHomepage();

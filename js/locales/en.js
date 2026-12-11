@@ -24,6 +24,11 @@ export default {
     "home.orderFailed": "Couldn't save the new order",
     "home.addTemplate": "Add template",
     "home.howTo": "How to prepare your template",
+    "home.tutorial": "How to use",
+    "common.close": "Close",
+    "tutorial.title": "How to use Doc Generator",
+    "tutorial.body": "Next to every field you would like to fill out in the form you must use curly braces like these: {} to indicate where the data you provide later in the form should be inserted.\n Inside the braces you must write a name for the field, this can be anything you want and a type for the field, in the current version three types are supported which are: text, number and date, it is possible to only include a name inside the braces however if a type is not provided the field will default to a text field, only text fields can be multiple lines long numbers and dates are limited to a single line only.\n\n Full syntax example for a standard field: {field_name:type} \n\nTo create a list of multiple fields that can be duplicated for multiple rows inside a table for example you must indicate the start of the list with {#name} and indicate the end with {/name}, both names for the start and end must match exactly and whatever fields are placed between the opening and closing tags can be replicated easily in the form.",
+
 
     "form.save": "Save",
     "form.saveDocx": "Save as .docx",
