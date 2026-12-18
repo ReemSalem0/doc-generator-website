@@ -309,11 +309,11 @@ async function showHomepage() {
 
 // Opens the tutorial modal from the question button
 function setupTutorial(){
-    const tutorialBtn = document.getElementById("tutorialBtn");
     const tutorialDialog = document.getElementById("tutorialDialog");
     const closeTutorialBtn = tutorialDialog.querySelector(".closeTutorialBtn");
 
-    tutorialBtn.addEventListener("click", () => tutorialDialog.showModal());
+    const tutorialOpeners = document.querySelectorAll("#tutorialBtn, #howToBtn");
+    tutorialOpeners.forEach((opener) => opener.addEventListener("click", () => tutorialDialog.showModal()));
     closeTutorialBtn.addEventListener("click", () => tutorialDialog.close());
 
     tutorialDialog.addEventListener("click", (event) => {
