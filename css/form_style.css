@@ -258,6 +258,7 @@ body > h1 {
     .docx-wrapper {
         background: none !important;
         padding: 0 !important;
+        zoom: 1 !important;
     }
 
     .docx-wrapper > section.docx {
