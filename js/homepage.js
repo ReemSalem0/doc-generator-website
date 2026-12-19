@@ -283,7 +283,7 @@ function renderTemplateList(templates) {
         card.querySelector(".template-card").dataset.id = template.id;
         card.querySelector(".template-name").textContent = template.displayName;
         // card.querySelector(".template-link").href = `/form.html?id=${template.id}`;
-        card.querySelector(".template-link").href = `/form.html?id=${template.id}`;
+        card.querySelector(".template-link").href = `${import.meta.env.BASE_URL}form.html?id=${template.id}`;
 
         checkbox.checked = selectedIds.has(template.id);
         checkbox.setAttribute("aria-label", t("home.select", { name: template.displayName }));
