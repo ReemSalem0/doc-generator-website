@@ -36,13 +36,13 @@ export function tagsToFields(tags){
 
     for(const [tag, inner] of Object.entries(tags)){
         if(Object.keys(inner).length > 0){
-            fields.push({ name: tag, label: tag, type: "loop", required: true, fields: tagsToFields(inner)});
+            fields.push({ name: tag, label: tag, type: "loop", required: false, fields: tagsToFields(inner)});
             continue;
         }
 
         const {name, type} = parseTag(tag);
 
-        fields.push({name, label: name, type, required: true});
+        fields.push({name, label: name, type, required: false});
     }
 
     return fields;
